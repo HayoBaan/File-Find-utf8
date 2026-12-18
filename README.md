@@ -6,7 +6,7 @@ File::Find::utf8 - Fully UTF-8 aware File::Find
 
 # VERSION
 
-version 0.016\_001
+version 0.017
 
 # SYNOPSIS
 
